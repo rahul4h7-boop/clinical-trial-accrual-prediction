@@ -1,0 +1,2 @@
+Investigator-planned prior: prior rate 1.67/mo | P(reach 60 by month 36) = 0.26 | predicted total median 53 (90% PI 38-71) | median completion month 41
+EHR-informed prior: prior rate 0.83/mo | P(reach 60 by month 36) = 0.00 | predicted total median 33 (90% PI 23-45) | median completion month 66

@@ -1,0 +1,18 @@
+terminated 3529 with reason 3247 accrual-related 1334 37.8%
+total terminated+completed 13708 share of all ended trials stopped for accrual 9.7%
+PHASE2 1223 553 45%
+PHASE1 917 260 28%
+PHASE1/PHASE2 510 148 29%
+NA 477 231 48%
+PHASE3 205 56 27%
+EARLY_PHASE1 109 43 39%
+PHASE4 55 33 60%
+PHASE2/PHASE3 33 10 30%
+sponsor OTHER 2054 1005 49%
+sponsor INDUSTRY 1260 240 19%
+sponsor NIH 179 74 41%
+sponsor NETWORK 26 11 42%
+sponsor FED 5 3 60%
+sponsor INDIV 5 1 20%
+median actual enrollment accrual-terminated 8.0 zero enrolled 0
+median enrollment completed 44
